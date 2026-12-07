@@ -118,3 +118,49 @@ header {
     width: 2rem;
     background: url("../assets/Icons/black arrow_right.svg") no-repeat center;
 }
+
+main{
+    width: 100%;
+    height: auto;
+    background-color: var(--off-white);
+}
+
+.exchange{
+    width: 100%;
+    height: auto;
+    padding: 4rem 1.6rem 6rem;
+    text-align: center;
+}
+.exchange--bg{
+    width: 20rem;
+    height: 100%;
+    aspect-ratio: 1/1;
+    background: url("../assets/Icons/bitcoin.svg") no-repeat center;
+    margin: 0 auto;
+}
+
+.exchange--content{
+    width: 90%;
+    min-width: 288px;
+    max-width: 900px;
+    margin: 4rem auto; /* Center the content horizontally */
+}
+
+.exchange--content h2{
+    color: var(--black);
+    font-size: 2.4rem;
+    font-weight: 700;
+    line-height: 2.6rem;
+}
+.exchange--content p{
+    color: var(--grey);
+    font-size: 1.6rem;
+    font-weight: 500;
+    line-height: 2rem;
+    margin-top: 3.2rem;
+}
+
+.exchange--cards{
+    display: flex;
+    flex-direction: column;
+}
