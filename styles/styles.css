@@ -2,8 +2,8 @@
 font-family: "DM Sans", sans-serif;
 font-family: "Inter", sans-serif;
 */
-:root{
-    --Linear-BG: linear-gradient(45deg, #201E1C 11%, #F7931A 100%);
+:root {
+    --Linear-BG: linear-gradient(207.8deg, #201E1C 11%, #F7931A 100%);
     --bitcoin-orange: #F7931A;
     --soft-orange: #FFE9D4;
     --secondary-blue: #1A9AF7;
@@ -18,9 +18,103 @@ font-family: "Inter", sans-serif;
     --black-shadow: 0px 4px 8px rgba(0, 0, 0, 0.16);
 }
 
-*{
+* {
     margin: 0;
     padding: 0;
     box-sizing: border-box;
 }
 
+html {
+    font-size: 62.5%;
+    font-family: "DM Sans", sans-serif;
+    scroll-behavior: smooth;
+}
+
+header {
+    position: relative;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    width: 100%;
+    min-width: 32rem;
+    height: 32rem;
+    text-align: center;
+    background: var(--Linear-BG);
+}
+
+.header-logo {
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: center;
+    gap: 8px;
+    width: 15rem;
+    align-self: center;
+    margin-top: 6rem;
+}
+
+.header-logo img {
+    width: 4rem;
+    height: 2.4rem;
+}
+
+.header-logo p {
+    color: var(--bitcoin-orange);
+    font-size: 2.4rem;
+    font-weight: 700;
+}
+
+.header--content {
+    width: 90%;
+    min-width: 288px;
+    max-width: 900px;
+    height: 218px;
+
+    margin-top: 3.2rem;
+    text-align: center;
+    align-self: center;
+}
+
+.header--content H1 {
+    color: var(--white);
+    font-size: 2.4rem;
+    font-weight: 700;
+    line-height: 2.6rem;
+}
+
+.header--content p {
+    color: var(--soft-orange);
+    font-size: 1.6rem;
+    font-weight: 400;
+    line-height: 2rem;
+    margin-top: 2.4rem;
+}
+
+.header-button {
+    position: absolute;
+    top: 29rem;
+    left: calc(50% - 12.5rem);
+    padding: 1.2rem 1.6rem;
+    width: 26rem;
+    height: 4.8rem;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 0.8rem;
+
+    background: var(--white);
+    box-shadow: var(--white-shadow);
+    border-radius: 4px;
+    color: var(--black);
+    font-size: 1.6rem;
+    font-weight: 700;
+    text-decoration: none;
+}
+
+.header-button span {
+    display: inline-block;
+    height: 2rem;
+    width: 2rem;
+    background: url("../assets/Icons/black arrow_right.svg") no-repeat center;
+}
