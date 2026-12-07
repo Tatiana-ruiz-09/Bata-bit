@@ -1,0 +1,18 @@
+/*FONTS
+font-family: "DM Sans", sans-serif;
+font-family: "Inter", sans-serif;
+*/
+:root{
+    --primary-color: #1E90FF;
+    --secondary-color: #FF6347;
+    --background-color: #F5F5F5;
+    --text-color: #333333;
+    --font-family: "DM Sans", sans-serif;
+}
+
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
