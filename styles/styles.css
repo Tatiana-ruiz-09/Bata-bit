@@ -3,11 +3,19 @@ font-family: "DM Sans", sans-serif;
 font-family: "Inter", sans-serif;
 */
 :root{
-    --primary-color: #1E90FF;
-    --secondary-color: #FF6347;
-    --background-color: #F5F5F5;
-    --text-color: #333333;
-    --font-family: "DM Sans", sans-serif;
+    --Linear-BG: linear-gradient(45deg, #201E1C 11%, #F7931A 100%);
+    --bitcoin-orange: #F7931A;
+    --soft-orange: #FFE9D4;
+    --secondary-blue: #1A9AF7;
+    --soft-blue: #E7F5FF;
+    --black: #201E1C;
+    --warm-black: #282623;
+    --grey: #BABABA;
+    --off-white: #FAF8F7;
+    --white: #FFFFFF;
+
+    --white-shadow: 0px 4px 8px rgba(89, 73, 30, 0.16);
+    --black-shadow: 0px 4px 8px rgba(0, 0, 0, 0.16);
 }
 
 *{
