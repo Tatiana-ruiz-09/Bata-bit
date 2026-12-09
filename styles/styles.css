@@ -124,9 +124,12 @@ header {
     min-width: 288px;
     max-width: 1000px;
     padding: 6rem 1.6rem;
-
-    text-align: center;
     background: var(--black);
+    color: #808080;
+}
+
+.features-container {
+    text-align: center;
 
     h2 {
         font-size: 2.4rem;
@@ -139,7 +142,6 @@ header {
         font-size: 1.6rem;
         font-weight: 400;
         line-height: 2rem;
-        color: #808080;
         margin-top: 2.4rem;
     }
 }
@@ -156,19 +158,20 @@ header {
     background: var(--warm-black);
     text-align: left;
 
-    img{
+    img {
         width: 24px;
         height: 24px;
     }
 
-    h3{
+    h3 {
         font-size: 1.8rem;
         font-weight: 700;
         line-height: 2rem;
         margin-top: 1rem;
         color: var(--white);
     }
-    p{
+
+    p {
         font-size: 1.6rem;
         font-weight: 400;
         line-height: 1.8rem;
